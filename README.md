@@ -67,8 +67,6 @@ An AI-focused project exploring intelligent analysis and software development.
 
 ## 🌐 Connect With Me
 
-## 🌐 Connect With Me
-
 - 💼 LinkedIn: [My LinkedIn](https://www.linkedin.com/in/gavidisaicharanteja)
 - 💻 LeetCode: [My LeetCode](https://leetcode.com/u/kl_2400032120/)
 - 👨‍🍳 CodeChef: [My CodeChef](https://www.codechef.com/users/kl2400032120)
